@@ -1,11 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <title>Tip & Tax Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    
+<body class="bg-gray-900 flex items-center justify-center min-h-screen">
+
+  <div class="bg-gray-800 text-white p-6 rounded-lg shadow w-96">
+
+    <h1 class="text-xl font-bold mb-4 text-center text-blue-400">
+      Tip & Tax Calculator
+    </h1>
+
+    <input id="bill" type="number" placeholder="Bill Amount"
+      class="w-full p-2 mb-2 rounded bg-gray-700 border border-gray-600">
+
+    <input id="tax" type="number" placeholder="Tax %"
+      class="w-full p-2 mb-2 rounded bg-gray-700 border border-gray-600">
+
+    <input id="tip" type="number" placeholder="Tip %"
+      class="w-full p-2 mb-2 rounded bg-gray-700 border border-gray-600">
+
+    <input id="code" type="text" placeholder="Discount Code (VIP / STUDENT)"
+      class="w-full p-2 mb-3 rounded bg-gray-700 border border-gray-600">
+
+    <button onclick="calculate()"
+      class="w-full bg-blue-600 p-2 rounded">
+      Calculate
+    </button>
+
+    <div id="output"
+      class="mt-4 bg-gray-700 p-3 rounded whitespace-pre-wrap text-sm">
+      Result
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
